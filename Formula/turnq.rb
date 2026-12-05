@@ -8,25 +8,27 @@ class Turnq < Formula
     depends_on "rust" => :build
   end
 
+  depends_on "llama.cpp"
+
   on_macos do
     on_arm do
-      url "https://github.com/MoxxyLabs/TurnQ/releases/download/v0.1.0-alpha.19/turnq-v0.1.0-alpha.19-aarch64-apple-darwin.tar.gz"
-      sha256 "ee81b8e7ceefdea1f8e5620eb9111c7016ebb18a5b5fad90accac1448cacbaef"
+      url "https://github.com/MoxxyLabs/TurnQ/releases/download/v0.1.0-alpha.20/turnq-v0.1.0-alpha.20-aarch64-apple-darwin.tar.gz"
+      sha256 "dcaecf69ba1683299c767ddf259de95ebe6b5b7bef02064a4e899b79881e7eb1"
     end
     on_intel do
-      url "https://github.com/MoxxyLabs/TurnQ/releases/download/v0.1.0-alpha.19/turnq-v0.1.0-alpha.19-x86_64-apple-darwin.tar.gz"
-      sha256 "4c79508373c65afdacfc5128cdad3a3a6e0af4c7a97c13cf7041d8cc2e968796"
+      url "https://github.com/MoxxyLabs/TurnQ/releases/download/v0.1.0-alpha.20/turnq-v0.1.0-alpha.20-x86_64-apple-darwin.tar.gz"
+      sha256 "e08ac08bafe704abe54360e99f3e94f5304e1f65f458dc43f7587082e14a0421"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/MoxxyLabs/TurnQ/releases/download/v0.1.0-alpha.19/turnq-v0.1.0-alpha.19-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "001aed2e23decb795236022fa1994d75b0036a563593fed0d0882ee15efdd88c"
+      url "https://github.com/MoxxyLabs/TurnQ/releases/download/v0.1.0-alpha.20/turnq-v0.1.0-alpha.20-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7aa65a4a1a5072536584324ee425bede4f663106e39847c1248ec484e3f4e572"
     end
     on_intel do
-      url "https://github.com/MoxxyLabs/TurnQ/releases/download/v0.1.0-alpha.19/turnq-v0.1.0-alpha.19-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6308d2ddab732f7bc4377eb309026723a24ee9630ede68a5673303aba71c538b"
+      url "https://github.com/MoxxyLabs/TurnQ/releases/download/v0.1.0-alpha.20/turnq-v0.1.0-alpha.20-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8578153da0c96f20496b5a821b8bddd28ff36bf35389a08439e6329a38be3b50"
     end
   end
 
