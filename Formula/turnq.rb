@@ -13,23 +13,23 @@ class Turnq < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/MoxxyLabs/TurnQ/releases/download/v0.1.0-alpha.51/turnq-v0.1.0-alpha.51-aarch64-apple-darwin.tar.gz"
-      sha256 "2ae0eb527c008305f1a3e29a33a229415ac668223e242a4310fae83647a08a52"
+      url "https://github.com/MoxxyLabs/TurnQ/releases/download/v0.1.0-alpha.52/turnq-v0.1.0-alpha.52-aarch64-apple-darwin.tar.gz"
+      sha256 "180c8917055c911066bb9fa2d8bc51a1c673fab3a62f0cc9cfc0aa24caf64deb"
     end
     on_intel do
-      url "https://github.com/MoxxyLabs/TurnQ/releases/download/v0.1.0-alpha.51/turnq-v0.1.0-alpha.51-x86_64-apple-darwin.tar.gz"
-      sha256 "de51ba41abed6c2ed6e920319b4e22b17612a3515d178555836c99b3f959a066"
+      url "https://github.com/MoxxyLabs/TurnQ/releases/download/v0.1.0-alpha.52/turnq-v0.1.0-alpha.52-x86_64-apple-darwin.tar.gz"
+      sha256 "8f07ba681385ef49ad889515ed568b068e9b0b0316d3ea820968783729224c00"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/MoxxyLabs/TurnQ/releases/download/v0.1.0-alpha.51/turnq-v0.1.0-alpha.51-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "58da715d960a90c7b9fe6a3ad789872e649fcb38baeb5dca7a580d855d20bca6"
+      url "https://github.com/MoxxyLabs/TurnQ/releases/download/v0.1.0-alpha.52/turnq-v0.1.0-alpha.52-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "adc7c240adec702da0b7e2e62dd7f97fca9a51fc8a5f3f4005b2f43d6b532637"
     end
     on_intel do
-      url "https://github.com/MoxxyLabs/TurnQ/releases/download/v0.1.0-alpha.51/turnq-v0.1.0-alpha.51-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7be1b6640217207155aee6add0ec38008244640868d29cf7547297c187503893"
+      url "https://github.com/MoxxyLabs/TurnQ/releases/download/v0.1.0-alpha.52/turnq-v0.1.0-alpha.52-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0bc41c433c2b2b7eb05b44877085ee048c13038ea40d42110d2431c65305c04e"
     end
   end
 
